@@ -1,0 +1,14 @@
+# Node / pnpm
+node_modules/
+dist/
+.pnpm-store/
+*.log
+pnpm-debug.log*
+.npmrc
+
+# Editor / OS
+.vscode/
+.DS_Store
+
+# Dev Containers
+.devcontainer/.devcontainer.log
